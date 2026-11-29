@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.Tropfen_33.yungs_structure_spacing_tuner.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "StructurePlacementMixin",
+    "RandomSpreadStructurePlacementMixin",
+    "BetterStrongholdsPlacementMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

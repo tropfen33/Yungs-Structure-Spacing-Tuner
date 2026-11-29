@@ -1,0 +1,36 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+issueTrackerURL = "https://github.com/tropfen33/Yungs-Structure-Spacing-Tuner/issues"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "Tropfen_33"
+description = '''Config-driven structure spacing: one distance multiplier per structure set for vanilla, Yung's Better mods and any other mod, including Better Strongholds' ring distances.'''
+logoFile = "yungs_structure_spacing_tuner_logo.png"
+
+[[mixins]]
+config = "yungs_structure_spacing_tuner.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "yungsapi"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
